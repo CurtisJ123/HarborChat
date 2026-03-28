@@ -1,0 +1,11 @@
+{
+  "name": "harborchat",
+  "version-string": "0.1.0",
+  "dependencies": [
+    "asio",
+    "miniaudio",
+    "nlohmann-json",
+    "opus",
+    "webview2"
+  ]
+}

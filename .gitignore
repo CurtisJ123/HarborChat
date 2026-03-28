@@ -1,0 +1,40 @@
+# Build outputs
+/build/
+/bin/
+/lib/
+/out/
+/cmake-build-*/
+
+# CMake generated files
+/CMakeCache.txt
+/cmake_install.cmake
+/CTestTestfile.cmake
+/Testing/
+/CMakeFiles/
+/install_manifest.txt
+
+# Visual Studio user and workspace files
+/.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+
+# MSVC intermediate and debug artifacts
+*.obj
+*.pch
+*.pdb
+*.idb
+*.ilk
+*.ipch
+*.tlog
+*.lastbuildstate
+*.recipe
+
+# Windows binaries and libraries produced by local builds
+*.exe
+*.dll
+*.lib
+*.exp
